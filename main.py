@@ -27,7 +27,7 @@ def customer_menu():
             customer.view_menu(mama_restaurant)
         elif choice == 2:
             item_name = input("Enter Item Name: ")
-            item_quantity = input("Enter Item Quantity: ")
+            item_quantity = int(input("Enter Item Quantity: "))
             customer.add_to_cart(restaurant=mama_restaurant,item_name=item_name,quantity=item_quantity)
         elif choice == 3:
             customer.view_cart()
